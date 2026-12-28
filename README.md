@@ -75,6 +75,10 @@ For the exact Q8Align 2.1.0-rc1 release, cite:
 
 The Zenodo record archives the versioned source and release assets. The GitHub release remains explicitly marked as a prerelease; this software archive is not a peer-reviewed journal publication.
 
+## Contributing and support
+
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes. The project uses the [Code of Conduct](CODE_OF_CONDUCT.md). For usage questions and reproducible bug reports, see [SUPPORT.md](SUPPORT.md) or open an issue at https://github.com/masoodrehman1/Q8Align/issues.
+
 ## Contact
 
 Masood Ur Rehman - `maasoodrehman@gmail.com`
