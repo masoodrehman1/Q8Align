@@ -1,8 +1,12 @@
-# Q8Align V2.1 - source release candidate
+# Q8Align V2.1 - software release candidate
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25721390.svg)](https://doi.org/10.5281/zenodo.25721390)
 
 Q8Align is an experimental Rust implementation of a one-sided filter-and-verify method for thresholded DNA local-alignment search. It uses exact, non-overlapping 8-base query blocks, a signed-diagonal weighted-chain certificate, optional Stage-0 hit screening, and exact Smith-Waterman verification of candidates that survive filtering.
 
-> **Repository status (28 December 2026):** the source repository is public at https://github.com/masoodrehman1/Q8Align. The V2.1 source snapshot and dependency lockfile are included; source identities are checked by `scripts/verify_source_identity.sh`. GitHub Actions CI run #5 passed on commit `aba6535b3fb099b3635d6967d4bcc63ca7ee2354`, including source identity, the automated dependency licence report check, Rust unit tests, and scripted self-tests. The author also built and tested the release executable locally on WSL/Linux. Its SHA-256 is `febe731532412ff3ba78aa49dbcf93b5a7f485173874255f05aa2d19207723b3`. This local build is not claimed to be byte-identical to any historical benchmark executable or to a future GitHub Actions build.
+> **Repository and release status (28 December 2026):** the public source repository is https://github.com/masoodrehman1/Q8Align. The release tag `q8align-v2.1.0-rc1` points to source commit `4317bf46ca40b9d88bc7e1270fdd45efd2f692f9`. GitHub Actions CI passed on that commit, and the tagged release workflow completed successfully. The workflow published a Linux x86-64/AVX2 executable and its checksum, together with the user guide, reproducibility record, and third-party notices/licence report. The hosted executable SHA-256 is `984f63fdb0a32c36ccc1e6eb5e7745005a2ca8e4f176557d6b2266918ffef249`. The hosted binary is a new build and is not asserted to be byte-identical to any historical benchmark executable. The GitHub release is marked as a prerelease (2.1.0-rc1).
+>
+> **Zenodo archive:** the exact 2.1.0-rc1 software archive has version-specific DOI [10.5281/zenodo.25721390](https://doi.org/10.5281/zenodo.25721390). The all-versions Concept DOI is [10.5281/zenodo.25721389](https://doi.org/10.5281/zenodo.25721389). Cite the version-specific DOI when referring to this release.
 >
 > **Licensing status:** MIT applies only to Q8Align-authored code that the author owns or is authorized to license; see `LICENSE` and `LICENSE_APPROVAL.md`. The automated dependency licence inventory for `x86_64-unknown-linux-gnu` is generated in `THIRD_PARTY_LICENSES.html`. CI regenerated the report and matched all 36 active Cargo dependency packages with zero missing or extra packages. This is a target-specific metadata/report check, not legal advice or a substitute for reviewing third-party licence obligations. Third-party components retain their own terms; see `THIRD_PARTY_NOTICES.md`.
 
@@ -55,20 +59,21 @@ This default scalar mode is a full-score/audit run, not a filter-only timing run
 
 The packaged local build passed 8 Rust unit tests and the scripted V2.1 self-tests on the author's WSL/Linux environment on 28 December 2026, including gamma/weighted-bridge, exhaustive binary-DNA, Stage-0, dense/sparse, multiword, packed-scan/cache, and FASTA CLI checks.
 
-GitHub Actions CI run #5 passed on 28 December 2026 for commit `aba6535b3fb099b3635d6967d4bcc63ca7ee2354`. The hosted job completed source-identity verification, regenerated and checked the dependency licence report, and ran the Rust tests and source self-tests. [View the CI run](https://github.com/masoodrehman1/Q8Align/actions/runs/52302912672).
+GitHub Actions CI passed on 28 December 2026 for source commit `4317bf46ca40b9d88bc7e1270fdd45efd2f692f9`. The hosted job completed source-identity verification, regenerated and checked the dependency licence report, and ran the Rust tests and source self-tests. [View the CI run](https://github.com/masoodrehman1/Q8Align/actions/runs/52314076089). The tagged release workflow also completed successfully, including its packaged build and checks. [View the release workflow](https://github.com/masoodrehman1/Q8Align/actions/runs/52319949236).
 
 The project archive records a matched 300-query benchmark. These are finite project results, not independent verification and not a universal performance claim. The benchmark compared one V2.1 executable with the tested BLASTn-plus-candidate-verification pipeline in six fixed cohorts. The 300 queries were controlled variants from six base query families, and each target database had 100 records. See [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md).
 
-## Publication / release status
+## Citation and archived release
 
-1. The public source repository is available at https://github.com/masoodrehman1/Q8Align.
-2. The local WSL/Linux build and packaged tests passed; its executable SHA-256 is recorded in `RELEASE_STATUS.md`.
-3. Hosted GitHub Actions CI run #5 passed. The automated dependency inventory for `x86_64-unknown-linux-gnu` covers all 36 active packages in the locked Cargo dependency tree, with zero missing or extra package entries.
-4. The tag-based release workflow is configured to repeat source-identity verification, regenerate and check the dependency licence report, run the packaged build/tests, and publish a Linux x86-64/AVX2 executable with its SHA-256, the dependency licence report, notices, user guide, and reproducibility record. It is triggered by a tag matching `q8align-v*`; the initial candidate tag is `q8align-v2.1.0-rc1`. The workflow has not yet been triggered.
-5. Before publishing, the author should review the generated report and applicable upstream notices for the exact release dependency set. The automated checks establish report reproducibility and package coverage; they are not a legal opinion.
-6. Archive the eventual versioned GitHub release (for example, with Zenodo) and update manuscript metadata with the permanent URL/DOI.
+For the exact Q8Align 2.1.0-rc1 release, cite:
 
-Until the tagged build and release workflow complete successfully, describe this as a public source release candidate, not a completed binary release or a journal publication.
+> Rehman, M. U. (2026). *Q8Align: score-aware filtering for thresholded DNA local alignment* (Version 2.1.0-rc1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25721390
+
+- **Version-specific DOI:** [10.5281/zenodo.25721390](https://doi.org/10.5281/zenodo.25721390) - identifies this exact archived release.
+- **Concept DOI:** [10.5281/zenodo.25721389](https://doi.org/10.5281/zenodo.25721389) - identifies the Zenodo record across all versions.
+- **GitHub source and release:** [repository](https://github.com/masoodrehman1/Q8Align) · [2.1.0-rc1 release](https://github.com/masoodrehman1/Q8Align/releases/tag/q8align-v2.1.0-rc1).
+
+The Zenodo record archives the versioned source and release assets. The GitHub release remains explicitly marked as a prerelease; this software archive is not a peer-reviewed journal publication.
 
 ## Contact
 
