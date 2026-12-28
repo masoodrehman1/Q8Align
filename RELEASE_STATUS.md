@@ -1,6 +1,6 @@
 # Release status - 28 December 2026
 
-This is a public source release candidate. The repository was created and the initial source commit was pushed to https://github.com/masoodrehman1/Q8Align on 28 December 2026. No tagged GitHub Release or DOI has yet been created.
+This is a public source release candidate. The repository is available at https://github.com/masoodrehman1/Q8Align. No tagged GitHub Release or DOI has yet been created.
 
 | Item | Status |
 |---|---|
@@ -8,20 +8,20 @@ This is a public source release candidate. The repository was created and the in
 | Companion weighted-bridge module | Included; SHA-256 verification passes |
 | Cargo manifest and lockfile | Included from the archived V2.1 project |
 | User guide and algorithm overview | Included |
-| CI workflow | Configured; hosted GitHub Actions result must be checked |
-| Tag-based release workflow | Configured; not yet triggered |
+| GitHub Actions CI | **PASS** - run #5, commit `aba6535b3fb099b3635d6967d4bcc63ca7ee2354`, 28 December 2026 |
+| Frozen source identity | **PASS** - checked by CI and local script |
+| Automated dependency licence report | **PASS** - target `x86_64-unknown-linux-gnu`; 36 active packages; 36 report entries; zero missing/extra |
+| Tag-based release workflow | Configured to rerun source, licence, and packaged build/test checks; not yet triggered |
 | Q8Align-authored code licence | MIT approved by author on 28 December 2026; operative `LICENSE` included |
-| Third-party notices | Parasail notices included; full transitive dependency inventory remains required before binary redistribution |
+| Third-party notices | Parasail notices included; generated per-dependency licence texts/report included in `THIRD_PARTY_LICENSES.html` |
 | Local compiled executable | Built on the author's WSL/Linux environment on 28 December 2026; SHA-256: `febe731532412ff3ba78aa49dbcf93b5a7f485173874255f05aa2d19207723b3` |
 | Local build/test result | 8 Rust unit tests and scripted self-tests/FASTA CLI smoke tests passed |
-| GitHub binary Release | Pending dependency licence inventory and CI review |
-| DOI/archive | Pending tagged public versioned release |
-| Funding declaration | Author confirmed no specific external or institutional funding on 28 December 2026 |
-| Competing-interest declaration | Author confirmed no relevant financial or non-financial competing interests on 28 December 2026 |
+| GitHub binary Release | Pending tagged release workflow run |
+| DOI/archive | Pending versioned GitHub release |
 
-The local executable hash identifies this newly built binary. It is not evidence that the binary is byte-identical to any historical benchmark executable. The local test results are finite project tests, not independent verification or proof of universal correctness.
+The local executable hash identifies this newly built binary. It is not evidence that the binary is byte-identical to any historical benchmark executable or to a future GitHub Actions build. The local test results and hosted CI are finite software checks, not independent proof or a demonstration of universal correctness.
 
-The GitHub release workflow is configured to build and publish a Linux x86-64 binary when a `q8align-v*` tag is pushed. Do not create such a tag until the complete transitive dependency licence inventory has been generated, reviewed, and required upstream notices have been preserved. The workflow's generated binary will be a new CI build and must be identified by its own checksum.
+The automated dependency licence check verifies reproducibility of the generated report and its package/version coverage against the active Cargo tree for the specified Linux target. It is not a legal opinion, an ownership determination, or a substitute for reviewing upstream terms and notices.
 
 The MIT grant applies only to Q8Align-authored code the author owns or is authorized to license; it does not alter third-party terms.
 
