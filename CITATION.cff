@@ -1,7 +1,17 @@
 cff-version: 1.2.0
-message: "Please cite Q8Align using the associated software paper when a permanent publication is available. Until then, cite the versioned source release and record its commit hash."
+message: "If you use Q8Align, please cite the archived 2.1.0-rc1 software release using its version-specific DOI. The Concept DOI identifies the Zenodo archive across all versions."
 title: "Q8Align: score-aware filtering for thresholded DNA local alignment"
 version: "2.1.0-rc1"
+date-released: "2026-12-28"
+doi: "10.5281/zenodo.25721390"
+repository-code: "https://github.com/masoodrehman1/Q8Align"
+identifiers:
+  - description: "Concept DOI for the Zenodo record containing all Q8Align versions."
+    type: doi
+    value: "10.5281/zenodo.25721389"
+  - description: "Version-specific DOI for Q8Align 2.1.0-rc1."
+    type: doi
+    value: "10.5281/zenodo.25721390"
 license: "MIT"
 authors:
   - family-names: "Rehman"
