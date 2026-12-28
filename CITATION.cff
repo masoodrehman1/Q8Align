@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite Q8Align using the associated software paper when a permanent publication is available. Until then, cite the versioned source release and record its commit hash."
+title: "Q8Align: score-aware filtering for thresholded DNA local alignment"
+version: "2.1.0-rc1"
+license: "MIT"
+authors:
+  - family-names: "Rehman"
+    given-names: "Masood Ur"
+    affiliation: "Independent Researcher, Pakistan"
+    email: "maasoodrehman@gmail.com"

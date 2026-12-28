@@ -1,0 +1,7 @@
+/target/
+/dist/
+/cache-dir/
+*.tsv
+*.fa.fai
+*.rgeapack
+.DS_Store
