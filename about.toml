@@ -1,0 +1,24 @@
+accepted = [
+    "Apache-2.0",
+    "MIT",
+    "BSD-3-Clause",
+    "ISC",
+    "Unicode-3.0",
+    "Zlib",
+]
+
+targets = [
+    "x86_64-unknown-linux-gnu",
+]
+
+ignore-build-dependencies = false
+ignore-dev-dependencies = false
+ignore-transitive-dependencies = false
+
+[rgea_v13_parasail_verify.clarify]
+license = "MIT"
+
+[[rgea_v13_parasail_verify.clarify.files]]
+path = "LICENSE"
+license = "MIT"
+checksum = "37d795f49bf49a45652cbedb45f5d088859368135f3ae47477754a8779222e9c"
