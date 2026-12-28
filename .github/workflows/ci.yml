@@ -1,4 +1,5 @@
 name: q8align-ci
+
 on:
   push:
     branches: [main]
@@ -9,15 +10,26 @@ on:
 jobs:
   test-linux-x86_64:
     runs-on: ubuntu-24.04
+
     steps:
       - uses: actions/checkout@v4
+
       - name: Install native build dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y build-essential cmake clang libclang-dev pkg-config
+          sudo apt-get install -y build-essential cmake clang libclang-dev pkg-config python3
+
       - name: Install stable Rust
         uses: dtolnay/rust-toolchain@stable
+
+      - name: Install cargo-about 0.9.3
+        run: cargo install --locked --version 0.9.3 --features cli cargo-about
+
       - name: Verify frozen source identity
         run: ./scripts/verify_source_identity.sh
+
+      - name: Verify third-party licence report
+        run: ./scripts/check_licenses.sh
+
       - name: Run Rust tests and source self-tests
         run: ./scripts/run_checks.sh
