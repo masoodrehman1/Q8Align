@@ -77,4 +77,4 @@ The Zenodo record archives the versioned source and release assets. The GitHub r
 
 ## Contact
 
-Masood Ur Rehman - `masoodrehman@gmail.com`
+Masood Ur Rehman - `maasoodrehman@gmail.com`
