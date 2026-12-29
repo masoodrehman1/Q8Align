@@ -22,6 +22,7 @@ Q8Align is a thresholded candidate filter, not a general-purpose aligner and not
 - `src/rgea_weighted_bridge.rs` - companion generalized weighted-bridge module.
 - `Cargo.toml`, `Cargo.lock` - pinned Rust package manifest and dependency resolution.
 - `docs/USER_GUIDE.md` - prerequisites, build, FASTA input, command examples, output.
+- `docs/INDEPENDENT_TESTING.md` - step-by-step release download, checksum verification, self-tests, FASTA smoke test, and tester report template.
 - `docs/ALGORITHM_OVERVIEW.md` - concise algorithm and theorem overview.
 - `docs/REPRODUCIBILITY.md` - source/binary identities, benchmark scope, recorded environment.
 - `THIRD_PARTY_NOTICES.md` - Parasail notices and dependency inventory information.
@@ -31,6 +32,10 @@ Q8Align is a thresholded candidate filter, not a general-purpose aligner and not
 - `paper/` - updated SoftwareX-style manuscript (DOCX and PDF).
 - `LICENSE`, `LICENSE_APPROVAL.md` - MIT terms for Q8Align-authored code and the approval record.
 - `.github/workflows/` - CI and tagged-release workflows.
+
+## Independent testing
+
+New testers should start with the [independent testing quick-start](docs/INDEPENDENT_TESTING.md). It gives copy-and-paste commands for the prebuilt Linux x86-64/AVX2 release, checksum verification, bundled self-tests, a synthetic FASTA example, and reporting results. It also explains what these smoke tests do—and do not—establish.
 
 ## Quick start
 
