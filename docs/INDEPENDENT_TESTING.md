@@ -4,7 +4,7 @@ This guide is for someone who has not used Q8Align before. It takes you through 
 
 **Release under test:** Q8Align `q8align-v2.1.0-rc1`  
 **Source tag:** `q8align-v2.1.0-rc1`  
-**Source commit:** `4317bf46ca40b9d88bc7e1270fdd45efd2f692f9  
+**Source commit:** `4317bf46ca40b9d88bc7e1270fdd45efd2f692f9`  
 **Release status:** prerelease  
 **Published binary:** Linux x86-64 with AVX2
 
@@ -133,6 +133,7 @@ Install Rust and Cargo using the official instructions at https://www.rust-lang.
 From the cloned `Q8Align` repository at the release tag, run:
 
 ```bash
+mkdir -p tester-results
 ./scripts/verify_source_identity.sh
 cargo test --locked
 cargo build --release --locked
